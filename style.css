@@ -62,3 +62,15 @@ nav a:hover{border-bottom-color:var(--accent);color:var(--accent)}
 .menu-grid img{border-radius:4px}
 .menu-board{transform:rotate(-.6deg);box-shadow:8px 10px 0 rgba(59,42,30,.12)}
 .button{border-radius:999px;padding:14px 36px}
+
+/* 作り込み */
+body{background-image:radial-gradient(rgba(59,42,30,.05) 1px,transparent 1px);background-size:22px 22px}
+.hero{position:relative}
+.hero::after{content:"つきまち珈琲";position:absolute;right:2vw;top:70px;writing-mode:vertical-rl;letter-spacing:.5em;color:var(--accent);font-size:.9rem}
+.hero-lead{font-size:1.15rem}
+.section{padding-top:90px;padding-bottom:90px}
+.menu-grid article:nth-child(2){margin-top:40px}
+.menu-grid article:nth-child(3){margin-top:80px}
+@media(max-width:700px){.hero::after{display:none}.menu-grid article{margin-top:0!important}}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
