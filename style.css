@@ -49,3 +49,16 @@ nav a:hover{border-bottom-color:var(--accent);color:var(--accent)}
 .logo,nav a{white-space:nowrap}
 
 .copyright{font-size:.85rem;letter-spacing:.06em}
+
+/* おしゃれ寄せ：編集っぽいレイアウト */
+.hero{max-width:1100px;margin:0 auto;padding-top:70px}
+.hero h1{font-size:clamp(2.6rem,7vw,5.2rem);letter-spacing:.02em}
+.hero-note{display:inline-block;border:1px solid var(--accent);border-radius:999px;padding:4px 16px}
+.hero-photo{margin-top:56px}
+.hero-photo img{aspect-ratio:16/8;object-fit:cover}
+.section h2{border-bottom:none;font-size:2.2rem;letter-spacing:.1em}
+.menu-grid{gap:32px}
+.menu-grid article{border:none;background:transparent}
+.menu-grid img{border-radius:4px}
+.menu-board{transform:rotate(-.6deg);box-shadow:8px 10px 0 rgba(59,42,30,.12)}
+.button{border-radius:999px;padding:14px 36px}
